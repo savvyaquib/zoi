@@ -138,7 +138,7 @@ export function MenuSwitch({ variant }: { variant: "masthead" | "dock" }) {
             href={t.href}
             aria-current={t.id === active ? "page" : undefined}
             onClick={(e) => go(e, t.id, t.href)}
-            className={`pb-3 text-center font-sans text-xs font-bold tracking-[0.18em] uppercase transition-colors duration-150 ease-out focus-visible:ring-2 focus-visible:ring-menu-red focus-visible:outline-none ${
+            className={`pb-3 text-center font-sans text-sm md:text-base font-bold tracking-[0.18em] uppercase transition-colors duration-150 ease-out focus-visible:ring-2 focus-visible:ring-menu-red focus-visible:outline-none ${
               t.id === active ? "text-menu-red" : "text-menu-ink/50 hover:text-menu-red"
             }`}
           >
